@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis XV - Luz</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- PANTALLA 1: SOBRE -->
+  <section id="pantalla-sobre" class="pantalla-sobre" aria-label="Abrir invitación">
+    <img src="1.png" alt="Sobre de invitación" class="img-sobre" />
+  </section>
+
+  <!-- PANTALLA 2: TARJETA PRINCIPAL -->
+  <main id="tarjeta-principal" class="tarjeta-principal oculto">
+    <audio id="audio-fondo" src="musica.mp3" loop preload="metadata"></audio>
+
+    <!-- PÁGINA 1: PORTADA Y MÚSICA (tia flor.png) -->
+    <section class="pagina-canva">
+      <img src="tia flor.png" alt="Portada XV Luz" class="img-fondo" />
+
+      <!-- Barra de progreso sobre la línea negra debajo de "Luz" -->
+      <div id="barra-progreso" class="barra-progreso-zona" aria-label="Progreso de la canción">
+        <div class="barra-linea">
+          <div id="progreso-relleno" class="progreso-relleno"></div>
+          <div id="progreso-punto" class="progreso-punto"></div>
+        </div>
+      </div>
+
+      <!-- Botón PLAY / PAUSA: círculo negro + ícono blanco -->
+      <button id="btn-play" type="button" class="zona-play" aria-label="Reproducir o pausar música" aria-pressed="false">
+        <svg id="icono-play" class="icono-estado" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="11" fill="#111111" />
+          <path d="M9.5 7.3v9.4l7.8-4.7-7.8-4.7z" fill="#ffffff" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+        </svg>
+        <svg id="icono-pausa" class="icono-estado oculto" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="11" fill="#111111" />
+          <rect x="8.2" y="7.2" width="2.7" height="9.6" rx="1" fill="#ffffff" />
+          <rect x="13.1" y="7.2" width="2.7" height="9.6" rx="1" fill="#ffffff" />
+        </svg>
+      </button>
+
+      <p id="estado-audio" class="estado-audio oculto"></p>
+    </section>
+
+    <!-- PÁGINA 2: CONTADOR, MAPA Y WHATSAPP (uwu.png) -->
+    <section class="pagina-canva">
+      <img src="uwu.png" alt="Detalles y confirmación" class="img-fondo" />
+
+      <div class="contador-container" aria-label="Cuenta regresiva">
+        <div class="contador-bloque">
+          <span id="dias" class="contador-num">00</span>
+          <span class="contador-label">DÍAS</span>
+        </div>
+        <span class="contador-sep">:</span>
+        <div class="contador-bloque">
+          <span id="horas" class="contador-num">00</span>
+          <span class="contador-label">HORAS</span>
+        </div>
+        <span class="contador-sep">:</span>
+        <div class="contador-bloque">
+          <span id="minutos" class="contador-num">00</span>
+          <span class="contador-label">MINUTOS</span>
+        </div>
+        <span class="contador-sep">:</span>
+        <div class="contador-bloque">
+          <span id="segundos" class="contador-num">00</span>
+          <span class="contador-label">SEGUNDOS</span>
+        </div>
+      </div>
+
+      <a
+        href="https://maps.app.goo.gl/PcvaJBJufUAoZ1rD7?g_st=aw"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="zona-click zona-mapa"
+        aria-label="Ver ubicación en Google Maps"
+      ></a>
+
+      <a
+        href="https://wa.me/5493874676048?text=Hola!%20Confirmo%20mi%20asistencia.%20Asistimos%20%5BN%C3%9AMERO%5D%20personas"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="zona-click zona-whatsapp"
+        aria-label="Confirmar asistencia por WhatsApp"
+      ></a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
